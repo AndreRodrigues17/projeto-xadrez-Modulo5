@@ -62,3 +62,4 @@ Abrir `http://localhost:5173` no browser. O server fica em `http://localhost:300
 - Recebe: o id no endereço
 - Se existe: 204, sem corpo
 - Se não existe: 404 com `{ "error": "mensagem" }`
+
