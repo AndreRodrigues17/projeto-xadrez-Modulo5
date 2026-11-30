@@ -19,9 +19,9 @@ app.get("/api/pecas", (req, res) => {
 });
 
 app.post("/api/pecas", (req, res) => {
-  const { name, value, color } = req.body;
+  const { name, value, color } = req.body || {};
 
-  if (!name || !name.trim()) {
+  if (typeof name !== "string" || !name.trim()) {
     return res.status(400).json({ error: "O nome é obrigatório" });
   }
   if (color !== "Branca" && color !== "Preta") {
