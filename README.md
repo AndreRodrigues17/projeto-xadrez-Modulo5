@@ -63,3 +63,13 @@ Abrir `http://localhost:5173` no browser. O server fica em `http://localhost:300
 - Se existe: 204, sem corpo
 - Se não existe: 404 com `{ "error": "mensagem" }`
 
+## Revisão do colega
+
+### André sobre a feature B do Rafa
+
+A funcionalidade apaga a peça no server e só a remove da lista após confirmação. Está bem implementada, mas acrescentaria uma confirmação antes de apagar.
+
+## Uso de IA
+
+- André e Rafa: Usei IA para dividir o trabalho em passos pequenos, perceber erros e rever o código o README assim como para escrever partes mais dificeis e melhor feitas
+
