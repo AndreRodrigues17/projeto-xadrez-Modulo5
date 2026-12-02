@@ -78,6 +78,7 @@ A feature do André serve para acrescentar uma peça. No client, o Formulario.js
 - 26/11: escolhemos o tema peças de xadrez, criámos o repositório e escrevemos o contrato da API. O André fez o server base, o pecas.json, o GET, o POST e o Formulario.jsx. O Rafa fez o client base, o componente Item, a rota DELETE e o botão Apagar.
 - 27/11: acrescentar o filtro por cor, a pesquisa por nome e o "A mostrar X de Y", e escrever no README as instruções para correr a app.
 - 30/11: corrigir o POST para responder 400 quando o nome não é texto.
+- 02/12: o Rafa mudou a pesquisa para procurar pelo início do nome.
 
 ## Uso de IA
 
