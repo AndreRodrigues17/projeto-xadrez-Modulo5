@@ -4,8 +4,8 @@
 
 Coleção de peças de xadrez (brancas e pretas), com um server Express e uma app React.
 
-- André: Feature A (POST /api/pecas e Formulario.jsx)
-- Rafa: Feature B (DELETE /api/pecas/:id, Item.jsx, filtro, pesquisa)
+- André: Feature A (POST /api/pecas e Formulario.jsx), mais o filtro por cor, a pesquisa por nome e o contador "A mostrar X de Y"
+- Rafa: Feature B (DELETE /api/pecas/:id e o botão Apagar no Item.jsx)
 
 ## Como correr a app
 
@@ -67,9 +67,18 @@ Abrir `http://localhost:5173` no browser. O server fica em `http://localhost:300
 
 ### André sobre a feature B do Rafa
 
-A funcionalidade apaga a peça no server e só a remove da lista após confirmação. Está bem implementada, mas acrescentaria uma confirmação antes de apagar.
+A feature do Rafa apaga uma peça. O botão Apagar do Item.jsx chama o onDelete com o id, e o App.jsx manda um DELETE ao server. A rota procura a peça pelo id: se não existe responde 404, e se existe tira-a do array, grava no pecas.json e responde 204. Está bem feito que a peça só saia da lista depois de o server confirmar. O que eu mudava era pedir confirmação antes de apagar, para não se perder uma peça por engano.
+
+### Rafa sobre a feature A do André
+
+A feature do André serve para acrescentar uma peça. No client, o Formulario.jsx tem três campos (nome, valor e cor), e ao enviar manda um POST ao server com esses dados em JSON. Enquanto espera, o botão fica desligado. No server, a rota valida o pedido: o nome tem de ser texto e não pode estar vazio, a cor tem de ser Branca ou Preta, e o valor tem de ser um número igual ou maior que 0. Se alguma coisa falhar, responde 400 com uma mensagem e não guarda nada. Se estiver tudo bem, cria um id novo (o maior id mais 1), grava a peça no pecas.json e responde 201. De volta ao client, uma mensagem de erro aparece junto ao formulário e uma peça nova entra na lista sem recarregar a página. Uma coisa bem feita: (o Rafa escreve). Uma coisa que eu mudava: (o Rafa escreve).
+
+## Registo da semana
+
+- 26/11: escolhemos o tema peças de xadrez, criámos o repositório e escrevemos o contrato da API. O André fez o server base, o pecas.json, o GET, o POST e o Formulario.jsx. O Rafa fez o client base, o componente Item, a rota DELETE e o botão Apagar.
+- 27/11: acrescentar o filtro por cor, a pesquisa por nome e o "A mostrar X de Y", e escrever no README as instruções para correr a app.
+- 30/11: corrigir o POST para responder 400 quando o nome não é texto.
 
 ## Uso de IA
 
-- André e Rafa: Usei IA para dividir o trabalho em passos pequenos, perceber erros e rever o código o README assim como para escrever partes mais dificeis e melhor feitas
-
+Usamos IA para fazer e perceber partes do codigo que não conseguisse fazer assim como para aprender.
