@@ -83,3 +83,5 @@ A feature do André serve para acrescentar uma peça. No client, o Formulario.js
 ## Uso de IA
 
 Usamos IA para fazer e perceber partes do codigo que não conseguisse fazer assim como para aprender.
+
+## Funcionamento Limpo em outra PASTA
