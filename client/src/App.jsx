@@ -45,7 +45,7 @@ function App() {
   const visiveis = pecas.filter(
     (p) =>
       (filtroCor === "Todas" || p.color === filtroCor) &&
-      p.name.toLowerCase().includes(pesquisa.toLowerCase())
+      p.name.toLowerCase().startsWith(pesquisa.toLowerCase())
   );
 
   if (loading) return <p>A carregar...</p>;
